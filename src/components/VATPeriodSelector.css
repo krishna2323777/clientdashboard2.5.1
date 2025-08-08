@@ -1,0 +1,600 @@
+/* VAT Period Selector Page Styles */
+.vat-period-selector-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+  padding: 20px;
+}
+
+.vat-period-selector-container {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  border-radius: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+/* Header Styles */
+.vat-period-selector-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 30px 20px 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.vat-period-selector-header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.vat-period-selector-icon {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #ec4899 0%, #f97316 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+}
+
+.vat-period-selector-title h2 {
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  margin-bottom: 5px;
+}
+
+.vat-period-selector-title p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  margin: 0;
+}
+
+
+
+/* Content Styles */
+.vat-period-selector-content {
+  padding: 30px;
+}
+
+.vat-period-selector-content h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 25px 0;
+  text-align: center;
+}
+
+.vat-period-selector-section {
+  margin-bottom: 30px;
+}
+
+.vat-period-selector-section h4 {
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 15px 0;
+}
+
+.vat-period-selector-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.vat-period-selector-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.vat-period-selector-button {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: white;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vat-period-selector-button:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.vat-period-selector-button.selected {
+  background: linear-gradient(135deg, #e7cba0 0%, #f3e9e2 100%) !important;
+  border-color: #e7cba0 !important;
+  color: #3b3b3b !important;
+  box-shadow: 0 4px 15px rgba(231, 203, 160, 0.13);
+  transform: translateY(-2px);
+}
+
+/* Information Box */
+.vat-period-selector-info {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 25px 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.vat-period-selector-info-icon {
+  color: #ec4899;
+  font-size: 20px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.vat-period-selector-info-text {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Action Buttons */
+.vat-period-selector-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.vat-period-selector-proceed-button {
+  background: #ec4899;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, box-shadow 0.3s, color 0.3s;
+  opacity: 0.92;
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.18);
+  min-width: 200px;
+}
+
+.vat-period-selector-proceed-button:hover:not(:disabled) {
+  background: #be185d;
+  color: #fff;
+  opacity: 1;
+}
+
+.vat-period-selector-proceed-button.active {
+  background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.28);
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.vat-period-selector-proceed-button.active:hover {
+  background: linear-gradient(135deg, #be185d 0%, #ec4899 100%);
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(236, 72, 153, 0.32);
+}
+
+.vat-period-selector-proceed-button:disabled {
+  background: #ec4899;
+  color: #fff;
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .vat-period-selector-page {
+    padding: 10px;
+  }
+  
+  .vat-period-selector-container {
+    width: 100%;
+    margin: 0;
+  }
+  
+  .vat-period-selector-header {
+    padding: 20px 20px 15px 20px;
+  }
+  
+  .vat-period-selector-content {
+    padding: 20px;
+  }
+  
+  .vat-period-selector-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .vat-period-selector-buttons {
+    flex-direction: column;
+  }
+  
+  .vat-period-selector-button {
+    width: 100%;
+  }
+}
+
+/* VAT Confirmation Popup Styles */
+.vat-confirmation-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(20, 22, 28, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  backdrop-filter: blur(6px);
+}
+
+.vat-confirmation-modal {
+  background: rgba(30, 32, 38, 0.98);
+  border-radius: 18px;
+  max-width: 520px;
+  min-width: 350px;
+  width: 100%;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.22);
+  border: 1px solid #23242b;
+  overflow: hidden;
+  animation: modalSlideIn 0.3s ease-out;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+.vat-confirmation-header {
+  background: transparent !important;
+  padding: 28px 32px 10px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 18px 18px 0 0;
+  border-bottom: none;
+}
+
+.vat-confirmation-icon {
+  width: 48px;
+  height: 48px;
+  background: rgba(255,255,255,0.07);
+  color: #e7cba0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.7rem;
+  box-shadow: none;
+}
+
+.vat-confirmation-header h3 {
+  color: #f3e9e2;
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.vat-confirmation-close {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.vat-confirmation-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.vat-confirmation-content {
+  padding: 32px 32px 28px 32px;
+  text-align: center;
+}
+
+.vat-confirmation-content p {
+  color: #f3e9e2;
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.vat-confirmation-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.vat-confirmation-yes, .vat-confirmation-no {
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.vat-confirmation-yes {
+  background: linear-gradient(135deg, #e7cba0 0%, #f3e9e2 100%) !important;
+  color: #3b3b3b !important;
+  box-shadow: 0 4px 15px rgba(231, 203, 160, 0.13);
+  border: 1px solid #e7cba0 !important;
+}
+.vat-confirmation-yes:hover {
+  background: linear-gradient(135deg, #f3e9e2 0%, #e7cba0 100%) !important;
+  color: #3b3b3b !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(231, 203, 160, 0.18);
+}
+
+.vat-confirmation-no {
+  background: #f5f5f3 !important;
+  color: #3b3b3b !important;
+  border: 1px solid #d1cdc7 !important;
+}
+.vat-confirmation-no:hover {
+  background: #e7e4df !important;
+  border-color: #bdb7ae !important;
+  color: #3b3b3b !important;
+  transform: translateY(-2px);
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .vat-confirmation-modal {
+    min-width: 0;
+    width: 98%;
+    max-width: 98vw;
+    margin: 10px;
+    padding: 0;
+  }
+  .vat-confirmation-header, .vat-confirmation-content {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+/* VAT Period Stepper Styles */
+.vat-period-stepper-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+  padding: 32px 0;
+}
+.vat-period-stepper-container {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  border-radius: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  padding: 0 0 32px 0;
+}
+.vat-period-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 36px 32px 18px 32px;
+  background: rgba(255,255,255,0.03);
+}
+.vat-period-stepper-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 90px;
+  position: relative;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+.vat-period-stepper-step.active {
+  opacity: 1;
+}
+.vat-period-stepper-step.completed {
+  opacity: 1;
+}
+.vat-period-stepper-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #23243a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: #a0a0b0;
+  border: 2.5px solid #4a4a6a;
+  margin-bottom: 4px;
+  transition: border 0.2s, background 0.2s, color 0.2s;
+}
+.vat-period-stepper-step.active .vat-period-stepper-circle {
+  background: #ec4899;
+  color: #fff;
+  border-color: #ec4899;
+}
+.vat-period-stepper-step.completed .vat-period-stepper-circle {
+  background: #10b981;
+  color: #fff;
+  border-color: #10b981;
+}
+.vat-period-stepper-number {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #a0a0b0;
+  margin-bottom: 2px;
+}
+.vat-period-stepper-step.active .vat-period-stepper-number,
+.vat-period-stepper-step.completed .vat-period-stepper-number {
+  color: #fff;
+}
+.vat-period-stepper-label {
+  font-size: 0.98rem;
+  color: #a0a0b0;
+  margin-top: 2px;
+  text-align: center;
+}
+.vat-period-stepper-step.active .vat-period-stepper-label,
+.vat-period-stepper-step.completed .vat-period-stepper-label {
+  color: #fff;
+  font-weight: 600;
+}
+.vat-period-stepper-line {
+  flex: 1 1 0;
+  height: 3px;
+  background: linear-gradient(90deg, #4a4a6a 0%, #23243a 100%);
+  border-radius: 2px;
+  margin: 0 0.2rem;
+  min-width: 32px;
+}
+.vat-period-stepper-step.completed ~ .vat-period-stepper-line {
+  background: linear-gradient(90deg, #10b981 0%, #4a4a6a 100%);
+}
+
+/* Step Content */
+.vat-period-stepper-content {
+  padding: 32px 32px 0 32px;
+  min-height: 340px;
+}
+.vat-period-stepper-period, .vat-period-stepper-docs, .vat-period-stepper-upload, .vat-period-stepper-confirm {
+  background: rgba(255,255,255,0.03);
+  border-radius: 14px;
+  padding: 32px 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  color: #fff;
+  text-align: center;
+}
+.vat-period-stepper-period h2, .vat-period-stepper-docs h2, .vat-period-stepper-upload h2, .vat-period-stepper-confirm h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #fff;
+}
+.vat-period-stepper-section {
+  margin-bottom: 30px;
+}
+.vat-period-stepper-docs ul {
+  list-style: disc inside;
+  margin: 0 auto 24px auto;
+  padding: 0;
+  color: #f3e9e2;
+  text-align: left;
+  max-width: 400px;
+}
+.vat-period-stepper-docs li {
+  margin-bottom: 10px;
+  font-size: 1.08rem;
+}
+.vat-period-stepper-upload input[type="file"] {
+  margin: 18px 0 10px 0;
+  color: #fff;
+  background: #23243a;
+  border: 1px solid #4a4a6a;
+  border-radius: 6px;
+  padding: 8px;
+}
+.vat-period-stepper-actions {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 32px;
+}
+.vat-period-stepper-next, .vat-period-stepper-back {
+  background: #ec4899;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(236, 72, 153, 0.13);
+}
+.vat-period-stepper-back {
+  background: #23243a;
+  color: #fff;
+  border: 1px solid #4a4a6a;
+  box-shadow: none;
+}
+.vat-period-stepper-next:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.vat-period-stepper-next:hover:not(:disabled) {
+  background: #be185d;
+}
+.vat-period-stepper-back:hover {
+  background: #35365a;
+}
+@media (max-width: 900px) {
+  .vat-period-stepper-container {
+    max-width: 99vw;
+    padding: 0 0 18px 0;
+  }
+  .vat-period-stepper {
+    padding: 18px 6px 10px 6px;
+  }
+  .vat-period-stepper-content {
+    padding: 18px 6px 0 6px;
+  }
+}
+@media (max-width: 600px) {
+  .vat-period-stepper-content {
+    min-height: 220px;
+    padding: 10px 2px 0 2px;
+  }
+  .vat-period-stepper-period, .vat-period-stepper-docs, .vat-period-stepper-upload, .vat-period-stepper-confirm {
+    padding: 16px 2px;
+  }
+  .vat-period-stepper {
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  .vat-period-stepper-step {
+    min-width: 60px;
+  }
+}
+
+ 
